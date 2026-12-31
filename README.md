@@ -13,7 +13,7 @@ Meu portfólio: quem eu sou, o que faço no trabalho e na comunidade, e os proje
 
 ## Segurança
 
-O site não usa cookies nem carrega nada de terceiros no navegador. Tem CSP com nonce por requisição, HSTS e o resto dos cabeçalhos de proteção, `security.txt`, CodeQL, Dependabot e `npm audit` no CI. Achou uma falha? Veja o [SECURITY.md](./SECURITY.md).
+O site não usa cookies nem carrega nada de terceiros no navegador. Tem CSP com nonce por requisição, HSTS e o resto dos cabeçalhos de proteção, `security.txt`, CodeQL e `npm audit` no CI. Achou uma falha? Veja o [SECURITY.md](./SECURITY.md).
 
 ## Rodar local
 

@@ -55,7 +55,7 @@ npm run test:e2e       # Playwright contra o build de produção (rode o build a
 
 - Trabalhe em branch e abra PR; o `ci.yml` roda tudo (inclusive E2E e `npm audit`).
 - Conventional Commits. Pre-commit roda `gitleaks`: se bloquear, remova o segredo (nunca `--no-verify`).
-- Dependabot (npm semanal, actions mensal) e CodeQL semanal.
+- CodeQL semanal.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

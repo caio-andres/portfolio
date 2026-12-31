@@ -19,4 +19,4 @@ Fora de escopo: ataques de negação de serviço, engenharia social e relatório
 - HSTS, `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy`, COOP/CORP
 - Nenhum cookie e nenhum recurso de terceiros carregado no navegador
 - Otimizador de imagens sob demanda desligado
-- CodeQL, Dependabot, `npm audit` e testes de segurança no CI; `gitleaks` no pre-commit
+- CodeQL, `npm audit` e testes de segurança no CI; `gitleaks` no pre-commit

@@ -1,0 +1,38 @@
+# deps / build
+node_modules
+.next
+out
+dist
+build
+coverage
+*.tsbuildinfo
+next-env.d.ts
+
+# testes
+playwright-report
+test-results
+blob-report
+.playwright-mcp
+
+# variáveis de ambiente (nunca commitar segredos)
+.env
+.env.*
+!.env.example
+
+# sistema / editores
+*.log
+.DS_Store
+.idea
+.vscode
+.abacusai
+
+# claude (contexto local do dono)
+.claude
+CLAUDE.md
+mudanca-*.md
+image-contexto-*.*
+_claude
+
+# planejamento e notas internas (o repositório é público)
+A-DECIDIR.md
+openspec
